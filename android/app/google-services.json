@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1045232750026",
+    "project_id": "flitter123-38528",
+    "storage_bucket": "flitter123-38528.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1045232750026:android:ebaae9043ed9e122599333",
+        "android_client_info": {
+          "package_name": "com.example.lab_assignment2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIRIKz0eACmFxol10vtQLpqIGlRdmmneU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
